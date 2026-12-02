@@ -1,0 +1,11 @@
+.gradle/
+.kotlin/
+build/
+out/
+*.class
+.vscode/*
+!.vscode/extensions.json
+.claude/
+
+# Puzzle inputs are not republished
+input.txt
