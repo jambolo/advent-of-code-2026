@@ -10,3 +10,12 @@ Simple. It's weird that `Map` is read-only and the mutable map is `MutableMap`.
 |-----:|---------:|
 |    1 | 50516100 |
 |    2 | 65444400 |
+
+## Day 2
+
+Clock math. It's annoying that a constant variable is declared with `val` and a mutable variable is declared with `var`.
+
+| Part | Answer |
+|-----:|-------:|
+|    1 |  3865  |
+|    2 |  6271  |
