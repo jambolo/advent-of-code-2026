@@ -25,7 +25,7 @@ fun solvePart1(program: String): Long {
     return total
 }
 
- // Assuming all 6 colors are present. Each distance is 6, except 5 at a color switch
+ // Assuming all 6 colors are present. Each distance is 6, except 1 less at the 5 color switches
  fun solvePart2(program: String): Long = program.length * 6L - 5L
 
 fun main(args: Array<String>) {

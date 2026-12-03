@@ -1,6 +1,6 @@
 # Advent Of Code 2026
 
-My solutions for Advent of Code 2026 implemented with Kotlin on the JVM, built with Gradle
+My solutions for Advent of Code 2026 implemented with Kotlin. I have never used Kotlin before, and my opinions here will probably reflect that.
 
 ## Day 1
 
@@ -17,5 +17,16 @@ Clock math. It's annoying that a constant variable is declared with `val` and a 
 
 | Part | Answer |
 |-----:|-------:|
-|    1 |  3865  |
-|    2 |  6271  |
+|    1 |   3865 |
+|    2 |   6271 |
+
+## Day 3
+
+Straightforward. I was worried about performance, so I started out computing the actual bounds for the first corner. But, then I decided to first try using naive bounds and just checking if the other corners were valid. The naive bounds turned out to be fast enough.
+
+The syntax `for (i in start until end)` is annoying because the precedence is not obvious.
+
+| Part | Answer |
+|-----:|-------:|
+|    1 |    322 |
+|    2 |   1281 |
