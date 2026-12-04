@@ -30,3 +30,12 @@ The syntax `for (i in start until end)` is annoying because the precedence is no
 |-----:|-------:|
 |    1 |    322 |
 |    2 |   1281 |
+
+## Day 4
+
+Straightforward. I was concerned about O(n²) performance, but it was not a problem. I was surprised to find out that a FFT solution would be O(n log n)
+
+| Part | Answer |
+|-----:|-------:|
+|    1 |   7823 |
+|    2 |   1803 |
