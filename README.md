@@ -39,3 +39,14 @@ Straightforward. I was concerned about O(n²) performance, but it was not a prob
 |-----:|-------:|
 |    1 |   7823 |
 |    2 |   1803 |
+
+## Day 5
+
+I simplified the solution in Part 1 by adding a NOP operation so that the length of every sequence is exactly 3, instead of up to 3. The trick to part 2 is to do a breadth-first search.
+
+I am happy to discover that Kotlin has transform functions and iterator adapters like other modern languages.
+
+| Part |  Answer  |
+|-----:|---------:|
+|    1 |    19096 |
+|    2 | 40829482 |

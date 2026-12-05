@@ -28,6 +28,7 @@ is a single project with flat `src/DayNN.kt`; this layout deviates to isolate da
 - Copy `day01/` to `dayNN/` (zero-padded), empty the input files.
 - In `Main.kt`, change the day number passed to `setup`.
 - No registration needed.
+- Do not commit.
 
 ## Run
 
