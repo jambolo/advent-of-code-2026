@@ -50,3 +50,14 @@ I am happy to discover that Kotlin has transform functions and iterator adapters
 |-----:|---------:|
 |    1 |    19096 |
 |    2 | 40829482 |
+
+## Day 6
+
+I enjoyed that puzzle. I came up with an easy way to build the grid very quickly. I ended up spending most of my time figuring out the transformation math.
+
+I'm not a fan of the `to` operator for the `Pair` type. Kotlin is a clunky language.
+
+| Part | Answer |
+|-----:|-------:|
+|    1 |   1282 |
+|    2 |  42,37 |

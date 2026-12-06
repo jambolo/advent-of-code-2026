@@ -25,8 +25,10 @@ is a single project with flat `src/DayNN.kt`; this layout deviates to isolate da
 
 ## New day
 
-- Copy `day01/` to `dayNN/` (zero-padded), empty the input files.
-- In `Main.kt`, change the day number passed to `setup`.
+- Create `dayNN/` (zero-padded) with `build.gradle.kts` (empty) and empty input files.
+- Write `Main.kt` as a skeleton modeled on `day01`'s: keep imports, `setup(NN, args)`,
+  input reading, part dispatch and answer printing; solver bodies are `TODO()`.
+  Do not copy day 1's solution logic.
 - No registration needed.
 - Do not commit.
 
