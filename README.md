@@ -89,3 +89,12 @@ Part 1 is easy if you know about triangle numbers. The key insight needed for pa
 |-----:|-----------------:|
 |    1 | kpsjpdjmkpdqvmkp |
 |    2 | vmmjdpsjqvpkmjds |
+
+## Day 9
+
+Not difficult, but so much coding for part 1, and part 2 needs even more!
+
+| Part |   Answer   |
+|-----:|-----------:|
+|    1 | 7966856582 |
+|    2 | 8632973240 |
