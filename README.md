@@ -61,3 +61,22 @@ I'm not a fan of the `to` operator for the `Pair` type. Kotlin is a clunky langu
 |-----:|-------:|
 |    1 |   1282 |
 |    2 |  42,37 |
+
+## Day 7
+
+Part 1 was trivial.
+
+There are languages that will compile this puzzle's input directly (with some syntax manipulation) and produce the output. Any LLM can do it, too.
+
+Sealed classes are interesting.
+
+Part 2 is killing me. I thought that just adding the inverse relationships (turning it into a directed graph) would be sufficient, but apparently it is not.
+
+Ok, I had AI tell me what I was missing, and it confirmed my fear that the location of a node can be deduced from the relationships of nodes that cannot be located. In other words, the solution is found by solving a linear system.
+
+I had Claude write the system solver for me because there appears to be no appropriate library for this case in kotlin. So, I consider part 2 to be a fail on my part.
+
+| Part |   Answer    |
+|-----:|------------:|
+|    1 | 17147,16737 |
+|    2 | 17124,14708 |
