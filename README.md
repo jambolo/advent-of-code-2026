@@ -80,3 +80,12 @@ I had Claude write the system solver for me because there appears to be no appro
 |-----:|------------:|
 |    1 | 17147,16737 |
 |    2 | 17124,14708 |
+
+## Day 8
+
+Part 1 is easy if you know about triangle numbers. The key insight needed for part 2 is that you don't need the entire buffer. You only need the start and the end.
+
+| Part |      Answer      |
+|-----:|-----------------:|
+|    1 | kpsjpdjmkpdqvmkp |
+|    2 | vmmjdpsjqvpkmjds |
