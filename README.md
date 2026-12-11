@@ -98,3 +98,14 @@ Not difficult, but so much coding for part 1, and part 2 needs even more!
 |-----:|-----------:|
 |    1 | 7966856582 |
 |    2 | 8632973240 |
+
+## Day 11
+
+Usually, I don't like the CPU puzzles because of all the implementation that is necessary just to get a result. But, this one only has two instructions, so it's not that bad ... yet. I was happy that I figured out how to invert the program and I thought that was enough, but of course it wasn't going to be that simple. Ranges were the obvious and correct solution, though it made the implementation more complicated than I preferred.
+
+After working with Kotlin a bunch now, my opinion is moving toward dislike.
+
+| Part |      Answer     |
+|-----:|----------------:|
+|    1 |         6239292 |
+|    2 | 188454573667360 |
